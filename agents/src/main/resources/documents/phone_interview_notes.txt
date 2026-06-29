@@ -1,0 +1,4 @@
+Phone interview notes:
+- Candidate communicates clearly and answers directly
+- Demonstrates practical backend troubleshooting approach
+- Positive attitude toward feedback and team collaboration

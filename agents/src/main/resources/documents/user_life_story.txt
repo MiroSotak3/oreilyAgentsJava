@@ -1,0 +1,4 @@
+Mario Sotak is a backend-focused software engineer with strong Java and Spring experience.
+He has worked on REST APIs, integrations, and cloud-native services.
+He collaborates well with cross-functional teams and mentors junior developers.
+Key strengths include problem solving, clean architecture, and pragmatic delivery.

@@ -1,0 +1,7 @@
+Role: Backend Java Engineer
+Stack: Java, Spring Boot, REST, SQL, Docker, CI/CD
+Requirements:
+- Build and maintain scalable backend services
+- Design robust APIs and integrations
+- Write tests and maintain code quality
+- Collaborate with product and platform teams
